@@ -8,8 +8,8 @@
   "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page" },
   "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
   "observability": { "enabled": true },
-  // D1 is created automatically on the first deploy
-  "d1_databases": [{ "binding": "DB", "database_name": "mkf-digital-db" }]
+  // D1 is created automatically on the first deploy 
+  "d1_databases": [{ "binding": "DB", "database_name": "mkf-digital-db1", "database_id": "4c447209-54f9-4cc8-80eb-f8f1eb9675c1" }]
   // OPTIONAL (needs a payment card on Cloudflare). To store new uploads in R2,
   // add a comma after the line above and remove the // from the next line:
   // "r2_buckets": [{ "binding": "FILES", "bucket_name": "mkf-digital-files" }]
