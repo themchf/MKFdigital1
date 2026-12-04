@@ -216,7 +216,7 @@ const views = {
 };
 
 function render() {
-  document.title = 'MKF DIGITAL';
+  document.title = 'MYTHICAL DIGITAL';
   app.replaceChildren(h('a', { class: 'skip', href: '#main' }, t('nav.skip')), header(), h('main', { id: 'main' }, views[page]()), footer());
 }
 
