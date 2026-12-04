@@ -96,5 +96,5 @@ function clearErrors(form) {
   form.querySelectorAll('.field-error').forEach((e) => { e.textContent = ''; });
   form.querySelectorAll('[aria-invalid]').forEach((e) => e.removeAttribute('aria-invalid'));
 }
-const brand = () => h('a', { class: 'brand', href: '/', dir: 'ltr' }, h('img', { src: '/favicon.svg', alt: '', width: 34, height: 34 }), h('span', {}, 'MKF ', h('b', {}, 'DIGITAL')));
+const brand = () => h('a', { class: 'brand', href: '/', dir: 'ltr' }, h('img', { src: '/favicon.svg', alt: '', width: 34, height: 34 }), h('span', {}, 'MYTHICAL ', h('b', {}, 'DIGITAL')));
 applyLanguage();
