@@ -26,7 +26,7 @@ window.I18N.en = {
   "home.step4d": "We supervise the work, check the quality and deliver it.",
   "home.work_title": "Featured projects",
   "home.work_empty": "Our featured projects will appear here soon.",
-  "home.why_title": "Why choose MKF DIGITAL",
+  "home.why_title": "Why choose MYTHICAL DIGITAL",
   "home.why1": "One point of contact",
   "home.why1d": "Every service is managed and supervised by one team.",
   "home.why2": "Clear quotations",
