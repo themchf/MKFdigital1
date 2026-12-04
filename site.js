@@ -156,7 +156,7 @@ function requestForm(category) {
 function service() {
   const category = site.categories.find((c) => c.slug === new URLSearchParams(location.search).get('slug'));
   if (!category) return section('missing', t('services.missing'), h('a', { class: 'btn', href: '/services' }, t('nav.services')));
-  document.title = `${tr(category, 'name')} | MKF DIGITAL`;
+  document.title = `${tr(category, 'name')} | MYTHICAL DIGITAL`;
   const list = tr(category, 'services').split('\n').map((s) => s.trim()).filter(Boolean);
   const work = site.portfolio.filter((p) => p.category_id === category.id);
   return [
