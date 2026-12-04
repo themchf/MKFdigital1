@@ -36,7 +36,7 @@ window.I18N.ar = {
   "home.why4": "بلغتك",
   "home.why4d": "تعامل معنا بالإنجليزية أو الكردية أو العربية.",
   "home.about_title": "من نحن",
-  "home.about_text": "MKF DIGITAL وكالة خدمات رقمية تابعة لـ MKF Innovations.",
+  "home.about_text": "MYTHICAL DIGITAL وكالة خدمات رقمية تابعة لـ MKF Innovations.",
   "footer.text": "رؤيتك. خبرتنا. منصة واحدة.",
   "footer.rights": "جميع الحقوق محفوظة.",
   "services.title": "الخدمات",
