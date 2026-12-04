@@ -27,7 +27,7 @@ function footer() {
   return h('footer', {}, h('div', { class: 'wrap foot' },
     h('div', {}, brand(), h('p', {}, content('footer_text', 'footer.text')), h('p', { class: 'muted' }, t('by'))),
     h('div', { class: 'foot-links' }, h('a', { href: '/services' }, t('nav.services')), h('a', { href: '/contact' }, t('nav.contact')), socials())),
-  h('p', { class: 'wrap muted' }, `© ${new Date().getFullYear()} MKF DIGITAL. ${t('footer.rights')}`));
+  h('p', { class: 'wrap muted' }, `© ${new Date().getFullYear()} MYTHICAL DIGITAL. ${t('footer.rights')}`));
 }
 
 function categoryCard(c, index) {
